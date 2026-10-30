@@ -4,7 +4,7 @@ NoformAcademySISUMMIT2026 Proje1 Ödevi
 Proje 1 Ödevi Linki : https://noformacademy.com/sisummit2026/proje01.html
 
 
-Proje 1 Ödevi sonucu : [Anadolu_Tekstil_2026_Surdurulebilirlik_Raporu.html](https://https://htmlpreview.github.io/?github.com/user-attachments/files/34185198/Anadolu_Tekstil_2026_Surdurulebilirlik_Raporu.html)
+Proje 1 Ödevi sonucu : [Anadolu_Tekstil_2026_Surdurulebilirlik_Raporu.html](https://htmlpreview.github.io/?github.com/user-attachments/files/34185198/Anadolu_Tekstil_2026_Surdurulebilirlik_Raporu.html)
 
 İlgili oluşturduğum promt : 
 `Sen, konusunda uzman veri analisti olduğundan dolayı `
