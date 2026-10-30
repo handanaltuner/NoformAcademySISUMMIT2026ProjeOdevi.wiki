@@ -1,4 +1,4 @@
-NoformAcademySISUMMIT2026 Proje1 Ödevi 
+Noform Academy - SISUMMIT2026 - Proje1 Ödevi 
 
 
 Proje 1 Ödevi Linki : https://noformacademy.com/sisummit2026/proje01.html
