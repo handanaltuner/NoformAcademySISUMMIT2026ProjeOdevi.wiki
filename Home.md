@@ -4,7 +4,7 @@ NoformAcademySISUMMIT2026 Proje1 Ödevi
 Proje 1 Ödevi Linki : https://noformacademy.com/sisummit2026/proje01.html
 
 
-Proje 1 Ödevi sonucu <a href="https://github.com/user-attachments/files/34185198/Anadolu_Tekstil_2026_Surdurulebilirlik_Raporu.html"
+Proje 1 Ödevi <a href="https://github.com/user-attachments/files/34185198/Anadolu_Tekstil_2026_Surdurulebilirlik_Raporu.html"
  target="_blank"
    rel="noopener noreferrer">
   SISUMMIT2026_ProjeOdevi1Surdurulebilirlik_Raporu.html
